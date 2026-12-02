@@ -1,0 +1,7 @@
+statement,property,date,type,amount,note
+2027-04,Example flat,2027-04-30,rent,1450.00,invented example
+2027-04,Example flat,2027-04-30,fee,145.00,
+2027-04,Example flat,2027-04-30,fee_vat,29.00,
+2027-04,Example flat,2027-04-30,repair,90.00,
+2027-04,Example flat,2027-04-30,held,100.00,float
+2027-04,Example flat,2027-04-30,payout,1086.00,
